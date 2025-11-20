@@ -1,0 +1,19 @@
+<h3>Lista de Alunos</h3>
+<table border="1" cellpadding="6" cellspacing="0" width="100%">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Matrícula</th>
+            <th>Curso</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let a of alunos">
+            <td>{{ a.id }}</td>
+            <td>{{ a.nome }}</td>
+            <td>{{ a.matricula }}</td>
+            <td>{{ a.curso }}</td>
+        </tr>
+    </tbody>
+</table>
